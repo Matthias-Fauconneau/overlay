@@ -1,0 +1,16 @@
+CC="clang"
+CXX="clang++"
+AR="llvm-ar"
+NM="llvm-nm"
+RANLIB="llvm-ranlib"
+STRIP="llvm-strip"
+OBJCOPY="llvm-objcopy"
+OBJDUMP="llvm-objdump"
+
+CFLAGS="-march=native -O2 -pipe -flto=thin"
+CXXFLAGS="${CFLAGS}"
+LDFLAGS="${LDFLAGS} -fuse-ld=mold -Wl,--as-needed"
+
+USE="clang lto"
+
+LLVM_TARGETS="AArch64 AMDGPU ARC ARM AVR BPF CSKY DirectX Hexagon Lanai LoongArch M68k Mips MSP430 NVPTX PISA PowerPC RISCV Sparc SPIRV SystemZ VE WebAssembly X86 XCore Xtensa"
