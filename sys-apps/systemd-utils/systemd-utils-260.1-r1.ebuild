@@ -3,7 +3,7 @@
 
 EAPI=8
 
-PYTHON_COMPAT=( python3_{11..14} )
+PYTHON_COMPAT=( python3_{11..15} )
 QA_PKGCONFIG_VERSION=$(ver_cut 1)
 
 # Avoid QA warnings about these eclasses
